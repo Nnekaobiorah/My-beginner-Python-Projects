@@ -5,7 +5,7 @@ print("Choose your category: History, Science, or Geography")
 category = input("Enter your category: ").capitalize()
 
 if category in readcsv:
-    print(readcsv[category])
+    print(readcsv[0:8])
 #     Q1Answer = input("Your answer: ").lower()
 
 #     print("Question 2: What is the largest planet in our solar system? \n A) Earth \n B) Jupiter \n C) Mars")
